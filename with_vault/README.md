@@ -180,7 +180,7 @@ This lab will create the following directory structure on the compute nodes:
 Download this git repository to your Slurm head node and run the provided vault setup script on the head node:
 
 ```bash
-git clone https://github.com/your-repo/slurm-tls.git
+git clone https://github.com/jeburks2/lci-slurm-tls/
 cd slurm-tls/with_vault
 ./01_setup_vault.sh
 ```
